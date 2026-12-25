@@ -6,3 +6,4 @@
 - [Atelier IT, Docker n8n & Conformité Logiciels PME (FR)](https://mronedev.github.io/atelier-it-pme/)
 - [Simulateurs Loi 69-21, Paie CNSS/IR & Création Entreprise Maroc (FR)](https://mronedev.github.io/simulateurs-entreprise-maroc/)
 - [Observatoire Investissement, Immobilier, Holding & IGOC EUR/MAD (FR)](https://mronedev.github.io/observatoire-invest-maroc/)
+- [Calculateurs Imprimantes, Scanners, Dock MacBook & Ergonomie Bureau (FR)](https://mronedev.github.io/calculateur-equipement-bureau/)
