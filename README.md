@@ -6,3 +6,4 @@ Root index and XML sitemap directory for MroneDEV open-source browser toolkits:
 - **Paperless Ops Suite:** https://mronedev.github.io/paperless-ops-suite/
 - **Atelier IT & Logiciels PME (FR):** https://mronedev.github.io/atelier-it-pme/
 - **Simulateurs Entreprise & Fiscalité Maroc (FR):** https://mronedev.github.io/simulateurs-entreprise-maroc/
+- **Observatoire Investissement EUR/MAD (FR):** https://mronedev.github.io/observatoire-invest-maroc/
