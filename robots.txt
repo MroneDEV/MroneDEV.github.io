@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://mronedev.github.io/sitemap.xml
 Sitemap: https://mronedev.github.io/cloudfax-hub/sitemap.xml
 Sitemap: https://mronedev.github.io/paperless-ops-suite/sitemap.xml
+Sitemap: https://mronedev.github.io/atelier-it-pme/sitemap.xml
