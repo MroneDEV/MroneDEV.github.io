@@ -1,6 +1,5 @@
-# MroneDEV Open-Source Web Utilities
+# MroneDEV Open-Source Browser Toolkits
 
-- [Root Portfolio Index](https://mronedev.github.io/)
-- [CloudFax Cost & OpenAPI v3 Toolkit](https://mronedev.github.io/cloudfax-hub/)
-- [Independent Cloud Fax Provider Comparison](https://attajer.com/compare/)
-- [Cloud Fax Architecture & Compliance Guides](https://attajer.com/)
+- [Root Index](https://mronedev.github.io/)
+- [CloudFax TCO & OpenAPI v3 Toolkit](https://mronedev.github.io/cloudfax-hub/)
+- [Paperless Cover Sheet, CPA & Notary Ops Suite](https://mronedev.github.io/paperless-ops-suite/)
